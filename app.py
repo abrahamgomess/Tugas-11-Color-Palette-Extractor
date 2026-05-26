@@ -1,3 +1,7 @@
+#Nama: Abraham Gomes Samosir
+#NPM: 140810240044
+#Kelas: B
+
 import streamlit as st
 import numpy as np
 from PIL import Image
